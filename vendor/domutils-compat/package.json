@@ -1,0 +1,13 @@
+{
+  "name": "domutils-compat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "domutils 3's exports on top of domutils 4, for the cheerio, css-select and htmlparser2 that Docusaurus builds with. package.json overrides their domutils dependency with this package.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "dependencies": {
+    "domhandler": "^6.0.1",
+    "domutils-4": "npm:domutils@^4.1.0"
+  }
+}
